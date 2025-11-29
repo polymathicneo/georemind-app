@@ -2,6 +2,14 @@
 
 A modern, location-based reminder application that helps you remember tasks when you're near specific places. Built with React, Leaflet, and Google Maps Platform APIs.
 
+## 🚀 Live Demo
+
+> **Deploy your own:** Follow the [Deployment Guide](./DEPLOYMENT.md) to get your public URL
+
+<!-- After deploying, add your live demo link here:
+**Live App:** [https://your-app.vercel.app](https://your-app.vercel.app)
+-->
+
 ## Features
 
 - 🗺️ **Interactive Satellite Maps** - High-resolution satellite imagery powered by Esri
@@ -77,6 +85,28 @@ npm run build
 ```
 
 The production-ready files will be in the `dist` directory.
+
+## 🌐 Deployment
+
+Ready to share your app with the world? See the [Deployment Guide](./DEPLOYMENT.md) for detailed instructions on deploying to:
+
+- **Vercel** (Recommended) - Zero-config deployment with automatic HTTPS
+- **Netlify** - Simple drag-and-drop or Git integration
+- **GitHub Pages** - Free hosting directly from GitHub
+
+### Quick Deploy to Vercel
+
+1. Push your code to GitHub
+2. Go to [vercel.com](https://vercel.com) and import your repository
+3. Add `VITE_GOOGLE_MAPS_API_KEY` environment variable
+4. Deploy and get your public URL!
+
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for complete step-by-step instructions.
+
+## 📝 Documentation
+
+- [Google Maps Setup Guide](./GOOGLE_MAPS_SETUP.md) - How to get and configure your API key
+- [Deployment Guide](./DEPLOYMENT.md) - Deploy to Vercel, Netlify, or GitHub Pages
 
 ## License
 
