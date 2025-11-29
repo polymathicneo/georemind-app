@@ -1,7 +1,10 @@
 {
-  "name": "app-development",
+  "name": "georemind-app",
+  "version": "1.0.0",
+  "author": "Shubham Sedai (Neo Sedai)",
+  "description": "Location-based reminder app with Google Maps integration and satellite maps",
+  "license": "MIT",
   "private": true,
-  "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",

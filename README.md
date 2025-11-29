@@ -1,5 +1,7 @@
 # GeoRemind - Location-Based Reminder App
 
+**Author:** Shubham Sedai (Neo Sedai)
+
 A modern, location-based reminder application that helps you remember tasks when you're near specific places. Built with React, Leaflet, and Google Maps Platform APIs.
 
 ## 🚀 Live Demo
@@ -108,6 +110,13 @@ See [DEPLOYMENT.md](./DEPLOYMENT.md) for complete step-by-step instructions.
 - [Google Maps Setup Guide](./GOOGLE_MAPS_SETUP.md) - How to get and configure your API key
 - [Deployment Guide](./DEPLOYMENT.md) - Deploy to Vercel, Netlify, or GitHub Pages
 
-## License
+## 👨‍💻 Author
 
-MIT
+**Shubham Sedai** (Neo Sedai)
+- GitHub: [@polymathicneo](https://github.com/polymathicneo)
+
+## 📄 License
+
+MIT License - Copyright (c) 2025 Shubham Sedai
+
+See [LICENSE](./LICENSE) file for details.
